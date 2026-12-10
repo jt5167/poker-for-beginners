@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<!--
+  Poker for Beginners by Bailey Tang
+  Generative AI note: the HTML structure and writing on this page were drafted with
+  help from Claude (Anthropic), then reviewed and published by Bailey Tang.
+  The card graphics and video were generated with code written by Claude.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Poker for Beginners</title>
+  <meta name="description" content="A simple guide to Texas Hold'em poker for complete beginners.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" width="48" height="48" alt="">
+        <span class="brand-name">Poker for Beginners</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="rankings.html">Hand Rankings</a></li>
+          <li><a href="strategy.html">Strategy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="hero">
+      <img src="images/hero.jpg"
+           srcset="images/hero.jpg 1x, images/hero@2x.jpg 2x"
+           width="800" height="400"
+           alt="Five playing cards, ace through ten, fanned out on a green poker table with stacks of chips">
+    </div>
+    <main id="main-content">
+      <h1>Learn Poker From Zero</h1>
+      <p>Never played poker before? Good. This site teaches you Texas Hold'em, the most popular version of poker, in plain language. No confusing slang, no pressure. By the end you will know how a hand works, which hands win, and how to avoid the mistakes most beginners make.</p>
+
+      <nav class="page-links" aria-label="On this page">
+        <strong>On this page</strong>
+        <ul>
+          <li><a href="#what-is-poker">What is Texas Hold'em?</a></li>
+          <li><a href="#how-a-hand-works">How a hand works</a></li>
+          <li><a href="#betting-actions">Your four choices</a></li>
+          <li><a href="#watch">Watch a hand</a></li>
+        </ul>
+      </nav>
+
+      <section id="what-is-poker">
+        <h2>What is Texas Hold'em?</h2>
+        <p>Texas Hold'em is a card game for 2 to 10 players. Each player gets two private cards, and five shared cards are placed in the middle of the table. You make the best five-card hand you can using any mix of your two cards and the five shared cards.</p>
+        <p>You win chips in one of two ways: have the best hand at the end, or make everyone else fold before then.</p>
+      </section>
+
+      <section id="how-a-hand-works">
+        <h2>How a hand works</h2>
+        <ol>
+          <li><strong>Blinds:</strong> two players put in a small forced bet so there is something to win.</li>
+          <li><strong>Pre-flop:</strong> everyone gets two face-down cards, then the first round of betting happens.</li>
+          <li><strong>The flop:</strong> three shared cards are dealt face up, followed by another round of betting.</li>
+          <li><strong>The turn:</strong> a fourth shared card, then more betting.</li>
+          <li><strong>The river:</strong> the fifth and final shared card, then the last round of betting.</li>
+          <li><strong>Showdown:</strong> players still in the hand show their cards. The best five-card hand wins the pot.</li>
+        </ol>
+      </section>
+
+      <section id="betting-actions">
+        <h2>Your four choices</h2>
+        <p>When it is your turn to act, you can do one of four things:</p>
+        <ul>
+          <li><strong>Check:</strong> pass without betting (only if nobody has bet yet).</li>
+          <li><strong>Bet or raise:</strong> put chips in, or put in more than the last player.</li>
+          <li><strong>Call:</strong> match the current bet to stay in.</li>
+          <li><strong>Fold:</strong> throw your cards away and give up the hand.</li>
+        </ul>
+      </section>
+
+      <section id="watch">
+        <h2>Watch a hand play out</h2>
+        <p>This short video shows one full hand from the deal to the showdown. The video has no sound.</p>
+        <video controls width="640" height="360" poster="media/video-poster.jpg" preload="metadata">
+          <source src="media/how-a-hand-plays.mp4" type="video/mp4">
+          Your browser does not support video. The hand: you hold king and jack, the board is king, nine, four, jack, two, and you win with two pair.
+        </video>
+        <p>In the video you hold a king and a jack. The board shows king, nine, four, jack and two, so you finish with two pair (kings and jacks) and beat your opponent's pair of nines.</p>
+      </section>
+
+      <p>Next step: learn which hands beat which on the <a href="rankings.html">Hand Rankings</a> page.</p>
+    </main>
+
+    <aside aria-labelledby="terms-heading">
+      <h2 id="terms-heading">Key Terms</h2>
+      <dl>
+        <dt>Pot</dt>
+        <dd>All the chips bet in the current hand.</dd>
+        <dt>Board</dt>
+        <dd>The five shared cards in the middle.</dd>
+        <dt>Hole cards</dt>
+        <dd>Your two private cards.</dd>
+        <dt>Blinds</dt>
+        <dd>Small forced bets that start the action.</dd>
+        <dt>All-in</dt>
+        <dd>Betting every chip you have left.</dd>
+      </dl>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Bailey Tang. A free guide for new poker players.</p>
+      <p>Card graphics and video created for this site. Headings use the Oswald font by Vernon Adams (SIL Open Font License).</p>
+    </div>
+  </footer>
+</body>
+</html>
