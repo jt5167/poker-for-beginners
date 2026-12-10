@@ -7,7 +7,7 @@
 /* ===== Web font ===== */
 @font-face {
   font-family: "Oswald";
-  src: url("../fonts/Oswald.ttf") format("truetype");
+  src: url("Oswald.ttf") format("truetype");
   font-weight: 200 700;
   font-display: swap;
 }
